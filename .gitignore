@@ -1,0 +1,9 @@
+# Compiled output
+*.class
+out/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.DS_Store
