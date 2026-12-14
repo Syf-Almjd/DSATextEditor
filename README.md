@@ -88,7 +88,7 @@ javac -d out *.java
 java -cp out DSATextEditor
 ```
 
-> **Build note:** as committed, `main` calls `Thread.sleep(500)` outside a `try` block, so `javac` (checked with OpenJDK 27) stops with *unreported exception InterruptedException*. Wrapping that call in the existing `try`/`catch` (or declaring `throws InterruptedException` on `main`) is enough to compile. The repository is kept as submitted.
+> Compiles with a current JDK (checked with OpenJDK 27).
 
 ## Status and limitations
 

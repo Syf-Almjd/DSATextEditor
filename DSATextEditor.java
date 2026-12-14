@@ -278,9 +278,13 @@ public class DSATextEditor {
 		redo.setBackground(Color.WHITE);
 		exit.setBackground(Color.WHITE);
 		StackStorage.txtEditor.grabFocus();
-		while (true) {
+		while (true) {
 			savebtn();
-			Thread.sleep(500);
+			try {
+			    Thread.sleep(500);
+			} catch (InterruptedException e) {
+			    Thread.currentThread().interrupt();
+			}
 			savebtn();
             try {
                 Thread.sleep(3000);
